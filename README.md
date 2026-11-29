@@ -2,7 +2,7 @@
 
 A responsive product catalog built with **Next.js 16 (App Router)** and **TypeScript**, using the public [DummyJSON Products API](https://dummyjson.com/docs/products). Users can browse products, filter by category, search with a debounced input, page through results, and open a detail page for each product. The UI follows the provided wireframe (header with search, category pills, product cards, detail page with gallery and "Add to Cart").
 
-- **Live demo:** _add your Vercel URL here_
+- **Live demo:** (https://product-listing-hazel-psi.vercel.app/)
 - **Repository:** _add your GitHub URL here_
 
 ---
